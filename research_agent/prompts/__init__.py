@@ -1,0 +1,26 @@
+"""Prompts for the research agent system."""
+
+from .orchestrator import ORCHESTRATOR_SYSTEM_PROMPT
+from .literature import LITERATURE_SCOUT_PROMPT
+from .extraction import PAPER_READER_PROMPT, FACT_EXTRACTION_SCHEMA
+from .compilation import FACT_COMPILER_PROMPT
+from .analysis import STATISTICIAN_PROMPT, ANALYSIS_CODE_PROMPT
+from .modeling import MODELER_PROMPT, MODEL_CODE_PROMPT
+from .hypothesis import HYPOTHESIS_GENERATOR_PROMPT
+from .critique import CRITIC_PROMPT
+from .synthesis import SYNTHESIZER_PROMPT
+
+__all__ = [
+    "ORCHESTRATOR_SYSTEM_PROMPT",
+    "LITERATURE_SCOUT_PROMPT",
+    "PAPER_READER_PROMPT",
+    "FACT_EXTRACTION_SCHEMA",
+    "FACT_COMPILER_PROMPT",
+    "STATISTICIAN_PROMPT",
+    "ANALYSIS_CODE_PROMPT",
+    "MODELER_PROMPT",
+    "MODEL_CODE_PROMPT",
+    "HYPOTHESIS_GENERATOR_PROMPT",
+    "CRITIC_PROMPT",
+    "SYNTHESIZER_PROMPT",
+]
