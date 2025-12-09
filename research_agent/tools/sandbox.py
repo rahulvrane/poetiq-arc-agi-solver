@@ -7,8 +7,6 @@ import sys
 import tempfile
 from typing import Optional, Any
 
-from .utils import generate_id, now_iso
-
 
 # Template for statistical analysis
 ANALYSIS_TEMPLATE = '''
